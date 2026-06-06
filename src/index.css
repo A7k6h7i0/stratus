@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+
+@theme {
+  --color-stratus-primary: #045089;
+  --color-stratus-accent: #f96d64;
+  --color-stratus-text: #333333;
+  --color-stratus-muted: #6e6e6e;
+  --color-stratus-light: #f7f7f7;
+  --color-stratus-teal: #48a9a6;
+  --color-stratus-green: #29cb97;
+  --font-sans: 'Nunito Sans', system-ui, sans-serif;
+  --font-body: 'Lato', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply w-full min-w-0 overflow-x-hidden bg-white text-stratus-text antialiased;
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    color: #333333;
+  }
+
+  img {
+    @apply h-auto max-w-full;
+  }
+}
+
+@layer utilities {
+  /* Minimal edge padding — no max-width cap (edge-to-edge layout) */
+  .site-gutter {
+    @apply w-full px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 2xl:px-20;
+  }
+
+  .site-gutter-y {
+    @apply py-12 sm:py-16 md:py-20 lg:py-24 xl:py-28;
+  }
+
+  .section-full {
+    @apply relative w-full;
+  }
+}
